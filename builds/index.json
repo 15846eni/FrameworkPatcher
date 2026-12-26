@@ -4,16 +4,20 @@
     "miro": {
       "OS4.0.0.10.XOMCNXM": {
         "android_version": "16",
-        "build_time": "2026-11-17T17:34:31Z",
+        "build_time": "2026-12-26T18:26:10Z",
         "patch_version": "3.0.0",
-        "release_url": "https://github.com/15846eni/FrameworkPatcher/releases/tag/build-tmp-44138039086",
-        "workflow_url": "https://github.com/15846eni/FrameworkPatcher/actions/runs/44138039086",
+        "release_url": "https://github.com/15846eni/FrameworkPatcher/releases/tag/build-tmp-51989130288",
+        "workflow_url": "https://github.com/15846eni/FrameworkPatcher/actions/runs/51989130288",
         "features": [
-          "disable_signature_verification"
+          "disable_signature_verification",
+          "cn_notification_fix",
+          "disable_secure_flag",
+          "kaorios_toolbox",
+          "add_gboard"
         ]
       }
     }
   },
-  "last_updated": "2026-11-17T17:35:21Z",
+  "last_updated": "2026-12-26T18:27:30Z",
   "engine_version": "3.0.0"
 }
